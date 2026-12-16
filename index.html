@@ -422,7 +422,7 @@ figure.sc-fig:has(> figcaption) > video { height: auto; flex: 1 1 0; min-height:
 .ex-badge { display: inline-block; vertical-align: middle; margin-left: 14px; padding: 6px 16px; border-radius: 999px; background: #E5484D; color: #fff; font: 800 26px/1.2 var(--font); }
 
 .git3 .box h3 img { width: 64px; height: 64px; vertical-align: -6px; margin-right: 14px; }
-html[data-theme="dark"] .git3 .box h3 img, html[data-theme="dark"] .golink img[src*="github"] { filter: invert(1); }
+html[data-theme="dark"] .git3 .box h3 img { filter: invert(1); }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; width: 100%; max-width: 1680px; align-items: stretch; }
 .two > .box { background: var(--tile); border-radius: 28px; padding: 40px 40px; box-shadow: 0 0 0 1px var(--hairline); text-align: left; display: flex; flex-direction: column; gap: 18px; min-width: 0; }
 .two .k { font: 700 26px/1.2 var(--font); color: var(--muted); }
@@ -452,6 +452,29 @@ html[data-theme="dark"] .git3 .box h3 img, html[data-theme="dark"] .golink img[s
 .big-list li { counter-increment: b; display: grid; grid-template-columns: 72px 1fr; gap: 24px; align-items: center; background: var(--tile); border-radius: 22px; padding: 22px 28px; font: 700 44px/1.3 var(--font); }
 .big-list li::before { content: counter(b); width: 64px; height: 64px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font: 800 32px/1 var(--font); }
 .big-list li small { display: block; font: 500 28px/1.4 var(--font); color: var(--muted); }
+
+.lg { width: 56px; height: 56px; padding: 10px; background: #fff; border-radius: 16px; box-sizing: content-box; object-fit: contain; flex: none; }
+.lgs { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+.two .bigword { font: 900 150px/0.9 var(--font-d); letter-spacing: -0.03em; color: var(--accent-text); margin: 0; }
+.two .chips { display: flex; gap: 10px; flex-wrap: wrap; }
+.two .chips span { font: 700 26px/1 var(--font); padding: 12px 18px; border-radius: 999px; background: var(--bg); box-shadow: 0 0 0 1px var(--hairline); }
+.tiles4 .t .lgs { margin-bottom: 6px; }
+.tiles4 .t .golink { align-self: flex-start; font-size: 28px; padding: 14px 26px 14px 20px; }
+.tiles4 .t .golink img { width: 34px; height: 34px; }
+.two .lgs .lg { width: 58px; height: 58px; padding: 10px; }
+.two .lgs { flex-wrap: nowrap; }
+.two .lgs { gap: 18px; margin-top: auto; }
+.mcprow { margin-top: 26px; width: 100%; max-width: 1700px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; background: var(--tile); border-radius: 22px; padding: 22px 28px; box-shadow: 0 0 0 1px var(--hairline); font: 700 30px/1.3 var(--font); }
+.mcprow .k { color: var(--accent-text); margin-right: 8px; }
+.deploy td .where { display: inline-flex; align-items: center; gap: 14px; }
+.deploy td .lg { width: 34px; height: 34px; padding: 7px; border-radius: 10px; }
+.big-list.five { gap: 14px; }
+.big-list.five li { padding: 16px 28px; font-size: 40px; }
+.thanks { display: flex; flex-direction: column; align-items: center; gap: 30px; }
+.thanks .end { font: 800 40px/1 var(--font); color: var(--muted); letter-spacing: .2em; }
+.thanks h2 { margin: 0; font: 900 200px/1 var(--font-d); letter-spacing: -0.03em; }
+.thanks .who { font: 600 36px/1 var(--font); color: var(--muted); }
+.thanks .links { display: flex; gap: 24px; margin-top: 20px; }
 /* ── 실습 시작 CSS ── */
 /* 11. 실습 한 단계: 왼쪽 큰 캡처, 오른쪽 치는 말(복사 단추)·성공 화면 */
 .sc-step .sc-body { display: grid; grid-template-columns: minmax(0, 1fr) 600px; grid-template-rows: minmax(0, 100%); gap: 56px; align-items: center; }
@@ -735,27 +758,36 @@ html[data-theme="dark"] .git3 .box h3 img, html[data-theme="dark"] .golink img[s
   <div class="sc-body"><div style="display:flex;flex-direction:column;align-items:center"><p class="sc-line">아주 <span class="accent">일부</span></p><p class="sc-sub2">상상의 크기만큼 무궁무진해요</p></div></div>
 </section>
 <section class="slide sc sc-two" data-id="x02" data-title="MCP와 스킬" data-exempt="글 많음,문장 샘,그림 없음">
-  <div class="sc-head"><span class="sc-chip">더 해 보기</span><h2 class="sc-title">MCP와 스킬</h2></div>
+  <div class="sc-head"><span class="sc-chip">더 해 보기</span><h2 class="sc-title">클로드에 붙이는 두 가지</h2></div>
   <div class="sc-body"><div class="two">
-    <div class="box"><span class="k">MCP</span><h3>손 달아 주기</h3><p>클로드가 못 만지던 것을 만지게 해요.</p><p class="ex">브라우저 열고 누르기 · 한글 파일 읽고 채우기 · 내 캘린더·메일 보기</p></div>
-    <div class="box"><span class="k">스킬</span><h3>일하는 법 메모</h3><p>자주 하는 일의 방식을 적어 둔 글 한 장(SKILL.md).</p><p class="ex">"보고서로" 한마디면 매번 같은 양식 · 남이 만든 걸 받아 쓸 수도</p></div>
+    <div class="box"><p class="bigword">MCP</p><h3>손 달아 주기</h3><p>못 만지던 프로그램·서비스를 만지게</p><div class="lgs"><img class="lg" alt="" src="더 해 보기/로고/playwright.svg"><img class="lg" alt="" src="더 해 보기/로고/googledrive.svg"><img class="lg" alt="" src="더 해 보기/로고/gmail.svg"><img class="lg" alt="" src="더 해 보기/로고/googlecalendar.svg"><img class="lg" alt="" src="더 해 보기/로고/notion.svg"><img class="lg" alt="" src="더 해 보기/로고/canva.png"><img class="lg" alt="" src="더 해 보기/로고/padlet.svg"></div></div>
+    <div class="box"><p class="bigword">SKILL</p><h3>일하는 법 메모</h3><p>자주 하는 일의 방식을 적은 글 한 장</p><div class="chips"><span>SKILL.md</span><span>"보고서로" → 매번 같은 양식</span><span>남이 만든 것 받아 쓰기</span></div></div>
   </div></div>
 </section>
 <section class="slide sc sc-two" data-id="x03" data-title="MCP 사례" data-exempt="글 많음,문장 샘">
   <div class="sc-head"><span class="sc-chip">MCP</span><h2 class="sc-title">제가 매일 쓰는 손 둘</h2></div>
   <div class="sc-body"><div class="two">
     <div class="box"><span class="k">Playwright · 브라우저</span><h3>직접 눌러 보기</h3><div class="term2"><div class="u">만든 타이머를 브라우저로 열어서 시작·멈춤 눌러 보고, 이상한 데 있으면 고쳐 줘</div><div class="c">브라우저 열고 시작 → 3초 뒤 멈춤 클릭</div><div class="c">멈춘 뒤 1초 더 줄어드는 문제를 찾아 고쳤어요</div></div><p class="ex">만든 걸 하나하나 눌러 보는 일을 클로드가 해요</p></div>
-    <div class="box"><span class="k">kordoc · 한글 문서</span><h3>hwp 읽고 채우기</h3><p class="ex" style="margin:0">"이거 깔아 줘" 한마디로 설치 끝난 화면 ↓</p><figure><img alt="" src="더 해 보기/36-kordoc-done.jpg"></figure><p class="ex">공문 붙임 양식 채우기 · 오늘 연수 동의서도 이걸로 (주민번호 칸은 비워 둠)</p></div>
+    <div class="box"><span class="k">kordoc · 한글 문서</span><h3>hwp 읽고 채우기</h3><p class="ex" style="margin:0">"이거 깔아 줘" 한마디로 설치 끝난 화면 ↓</p><figure><img alt="" src="더 해 보기/36-kordoc-done.jpg"></figure><p class="ex">공문 붙임 양식 빈칸 채우기 · 표 뽑기</p></div>
   </div></div>
 </section>
-<section class="slide sc sc-tiles" data-id="x04" data-title="커넥터 · 추천 스킬" data-exempt="글 많음,문장 샘,그림 없음">
-  <div class="sc-head"><span class="sc-chip">스킬 · 커넥터</span><h2 class="sc-title">받아 쓰는 스킬</h2></div>
+<section class="slide sc sc-tiles" data-id="x04" data-title="커넥터" data-exempt="글 많음,문장 샘,그림 없음">
+  <div class="sc-head"><span class="sc-chip">MCP · 커넥터</span><h2 class="sc-title">눌러서 켜는 MCP</h2></div>
   <div class="sc-body" style="flex-direction:column"><ul class="tiles4">
-    <li class="t"><b>문서 스킬</b><span>PPT·워드·엑셀·PDF 만들고 고치기 (Anthropic 공식)</span><button class="cp" data-cp="anthropics/skills 에 있는 document-skills 플러그인 깔아 줘">복사</button><span class="cp-msg"></span></li>
-    <li class="t"><b>frontend-design</b><span>웹 화면을 덜 AI스럽게, 더 예쁘게 (Anthropic 공식)</span><button class="cp" data-cp="frontend-design 플러그인 깔아 줘">복사</button><span class="cp-msg"></span></li>
-    <li class="t"><b>skill-creator</b><span>방금 한 방식을 내 스킬로 만들기 (Anthropic 공식)</span><button class="cp" data-cp="skill-creator 스킬 깔아 줘. 그리고 방금 한 방식을 스킬로 만들어 줘">복사</button><span class="cp-msg"></span></li>
-    <li class="t"><b>Superpowers</b><span>계획 → 만들기 → 점검 순서를 지키게 (개발용, 무거움)</span><button class="cp" data-cp="superpowers 플러그인 깔아 줘">복사</button><span class="cp-msg"></span></li>
-  </ul><p class="conn"><b>커넥터</b> · 구글 캘린더 · 지메일 · 노션 → claude.ai 설정의 커넥터에서 켜면 &quot;이번 주 일정 정리해 줘&quot;가 돼요</p></div>
+    <li class="t"><div class="lgs"><img class="lg" alt="" src="더 해 보기/로고/googledrive.svg"><img class="lg" alt="" src="더 해 보기/로고/gmail.svg"><img class="lg" alt="" src="더 해 보기/로고/googlecalendar.svg"></div><b>구글</b><span>드라이브 파일 찾기 · 메일 정리 · 이번 주 일정</span><a class="golink" href="https://claude.com/connectors/google-drive" target="_blank" rel="noopener">켜기 ↗</a></li>
+    <li class="t"><div class="lgs"><img class="lg" alt="" src="더 해 보기/로고/notion.svg"></div><b>노션</b><span>회의록 · 할 일 정리해서 페이지로</span><a class="golink" href="https://claude.com/connectors/notion" target="_blank" rel="noopener">켜기 ↗</a></li>
+    <li class="t"><div class="lgs"><img class="lg" alt="" src="더 해 보기/로고/canva.png"></div><b>캔바</b><span>내 디자인 찾기 · 새 디자인 만들기</span><a class="golink" href="https://claude.com/connectors/canva" target="_blank" rel="noopener">켜기 ↗</a></li>
+    <li class="t"><div class="lgs"><img class="lg" alt="" src="더 해 보기/로고/padlet.svg"></div><b>패들렛</b><span>패들렛 만들기 · 올라온 글 모아 보기</span><a class="golink" href="https://claude.com/connectors/padlet-mcp" target="_blank" rel="noopener">켜기 ↗</a></li>
+  </ul><div class="mcprow"><span class="k">내 컴에 까는 MCP</span><a class="golink" href="https://github.com/microsoft/playwright-mcp" target="_blank" rel="noopener"><img class="lg" alt="" src="더 해 보기/로고/playwright.svg">Playwright ↗</a><a class="golink" href="https://github.com/chrisryugj/kordoc" target="_blank" rel="noopener">kordoc · 한글 문서 ↗</a><span style="color:var(--muted);font-weight:500">→ &quot;깔아 줘&quot;</span></div></div>
+</section>
+<section class="slide sc sc-tiles" data-id="x04s" data-title="받아 쓰는 스킬" data-exempt="글 많음,문장 샘,그림 없음">
+  <div class="sc-head"><span class="sc-chip">스킬</span><h2 class="sc-title">받아 쓰는 스킬</h2></div>
+  <div class="sc-body" style="flex-direction:column"><ul class="tiles4">
+    <li class="t"><div class="lgs"><img class="lg" alt="" src="더 해 보기/로고/anthropic.svg"></div><b>문서 스킬</b><span>PPT·워드·엑셀·PDF 만들고 고치기</span><a class="golink" href="https://github.com/anthropics/skills" target="_blank" rel="noopener"><img alt="" src="6 대웹앱 짤/logo-github.svg">보기 ↗</a></li>
+    <li class="t"><div class="lgs"><img class="lg" alt="" src="더 해 보기/로고/anthropic.svg"></div><b>frontend-design</b><span>웹 화면을 덜 AI스럽게, 더 예쁘게</span><a class="golink" href="https://github.com/anthropics/skills/tree/main/skills/frontend-design" target="_blank" rel="noopener"><img alt="" src="6 대웹앱 짤/logo-github.svg">보기 ↗</a></li>
+    <li class="t"><div class="lgs"><img class="lg" alt="" src="더 해 보기/로고/anthropic.svg"></div><b>skill-creator</b><span>방금 한 방식을 내 스킬로 만들기</span><a class="golink" href="https://github.com/anthropics/skills/tree/main/skills/skill-creator" target="_blank" rel="noopener"><img alt="" src="6 대웹앱 짤/logo-github.svg">보기 ↗</a></li>
+    <li class="t"><div class="lgs"><img class="lg" alt="" src="6 대웹앱 짤/logo-github.svg"></div><b>Superpowers</b><span>계획 → 만들기 → 점검 순서 지키기 (개발용, 무거움)</span><a class="golink" href="https://github.com/obra/superpowers" target="_blank" rel="noopener"><img alt="" src="6 대웹앱 짤/logo-github.svg">보기 ↗</a></li>
+  </ul><p class="deploy-note">넣을 때도 말로 → &quot;이 깃허브 주소의 스킬 깔아 줘&quot; · 남이 만든 건 먼저 읽어 보고</p></div>
 </section>
 <section class="slide sc sc-two" data-id="x05" data-title="깔아 줘 · CLAUDE.md" data-exempt="글 많음,문장 샘,그림 없음">
   <div class="sc-head"><span class="sc-chip">세팅</span><h2 class="sc-title">세팅도 말로</h2></div>
@@ -767,16 +799,19 @@ html[data-theme="dark"] .git3 .box h3 img, html[data-theme="dark"] .golink img[s
 <section class="slide sc sc-deploy" data-id="x06" data-title="배포 고르기" data-exempt="글 많음,문장 샘,그림 없음">
   <div class="sc-head"><span class="sc-chip">배포</span><h2 class="sc-title">무엇을 만드느냐에 따라</h2></div>
   <div class="sc-body" style="flex-direction:column"><table class="deploy"><tr><th>만들 것</th><th>쓰는 곳</th><th>제 예</th></tr>
-    <tr><td>발표·학습지·한 장짜리 페이지</td><td>GitHub Pages</td><td>오늘 실습 · 디지털 발명 교실</td></tr>
-    <tr><td>링크 아는 사람만 · 빠르게 올리기</td><td>Netlify</td><td>수업성찰나눔 발표 덱</td></tr>
-    <tr><td>AI를 부르는 앱 · 서버가 필요할 때</td><td>Vercel</td><td>디노 글쓰기 코치</td></tr>
-    <tr><td>학생 로그인 · 기록 저장 (DB)</td><td>Supabase</td><td>Vercel 앱에 붙여 씀</td></tr>
-    <tr><td>구글 시트에 모으기 · 학교 구글 계정</td><td>clasp (Apps Script)</td><td>기후 탐사대 (옛 수업판)</td></tr>
+    <tr><td>발표·학습지·한 장짜리 페이지</td><td><span class="where"><img class="lg" alt="" src="더 해 보기/로고/githubpages.svg">GitHub Pages</span></td><td>오늘 실습 · 디지털 발명 교실</td></tr>
+    <tr><td>링크 아는 사람만 · 빠르게 올리기</td><td><span class="where"><img class="lg" alt="" src="더 해 보기/로고/netlify.svg">Netlify</span></td><td>수업성찰나눔 발표 덱</td></tr>
+    <tr><td>AI를 부르는 앱 · 서버가 필요할 때</td><td><span class="where"><img class="lg" alt="" src="더 해 보기/로고/vercel.svg">Vercel</span></td><td>디노 글쓰기 코치</td></tr>
+    <tr><td>학생 로그인 · 기록 저장 (DB)</td><td><span class="where"><img class="lg" alt="" src="더 해 보기/로고/supabase.svg">Supabase</span></td><td>Vercel 앱에 붙여 씀</td></tr>
+    <tr><td>구글 시트에 모으기 · 학교 구글 계정</td><td><span class="where"><img class="lg" alt="" src="더 해 보기/로고/googleappsscript.svg">clasp (Apps Script)</span></td><td>기후 탐사대 (옛 수업판)</td></tr>
   </table><p class="deploy-note">고르는 것도 말로 → &quot;이거 어디에 배포하면 좋아?&quot;</p></div>
 </section>
 <section class="slide sc sc-care" data-id="x07" data-title="조심할 것" data-exempt="글 많음,문장 샘,그림 없음">
-  <div class="sc-head"><span class="sc-chip">조심</span><h2 class="sc-title">공개 전에 꼭</h2></div>
-  <div class="sc-body"><ol class="big-list"><li><span>학생 이름·사진·성적은 넣지 않기<small>공개 저장소는 누구나 볼 수 있어요</small></span></li><li><span>비밀키(API 키)는 올리지 않기<small>"비밀키가 깃에 안 올라가게 해 줘"</small></span></li><li><span>설치·삭제 명령은 읽고 허용하기</span></li><li><span>잘 될 때마다 커밋해 두기<small>망가지면 "아까로 되돌려 줘"</small></span></li></ol></div>
+  <div class="sc-head"><span class="sc-chip">조심</span><h2 class="sc-title">에이전트 쓸 때 · 공개 전에</h2></div>
+  <div class="sc-body"><ol class="big-list five"><li><span>개인정보 파일은 열게 하지 않기<small>학생 명단·생기부·주민번호 든 파일은 작업 폴더에 두지 않기</small></span></li><li><span>학생 이름·사진·성적은 넣지 않기<small>공개 저장소는 누구나 볼 수 있어요</small></span></li><li><span>비밀키(API 키)는 올리지 않기<small>"비밀키가 깃에 안 올라가게 해 줘"</small></span></li><li><span>설치·삭제 명령은 읽고 허용하기</span></li><li><span>잘 될 때마다 커밋해 두기<small>망가지면 "아까로 되돌려 줘"</small></span></li></ol></div>
+</section>
+<section class="slide sc sc-full" data-id="x99" data-title="감사합니다" data-exempt="문장 샘,그림 없음">
+  <div class="sc-body"><div class="thanks"><p class="end">끝</p><h2>감사합니다</h2><p class="who">효성남초 양상경</p><div class="links"><a class="golink big" href="https://is.gd/deepvibe_deck" target="_blank" rel="noopener"><img alt="" src="6 대웹앱 짤/logo-claude-orange.svg">실습 덱 다시 보기 · is.gd/deepvibe_deck ↗</a><a class="golink big" href="https://is.gd/deepvibe_padlet" target="_blank" rel="noopener"><img class="lg" alt="" src="더 해 보기/로고/padlet.svg">패들렛 · is.gd/deepvibe_padlet ↗</a></div></div></div>
 </section>
   <section class="slide sc sc-trouble" data-id="t01" data-title="안 될 때 한눈에" data-group="부록 · 안 될 때" data-exempt="글 많음,문장 샘,그림 없음">
   <div class="sc-head"><span class="sc-chip">부록</span><h2 class="sc-title">안 될 때 한눈에</h2></div>
