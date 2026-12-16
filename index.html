@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko" data-theme="light" data-brand="baemin">
+<html lang="ko" data-theme="dark" data-brand="apple">
 <head>
 <meta name="robots" content="noindex">
 <meta charset="utf-8">
@@ -480,6 +480,7 @@ figure.sc-fig:has(> figcaption) > video { height: auto; flex: 1 1 0; min-height:
 .slot-box p { margin: 0 0 24px; font: 700 34px/1.3 var(--font); color: var(--muted); }
 .slot-input { height: 110px; border-radius: 18px; box-shadow: inset 0 0 0 3px var(--accent); display: flex; align-items: center; padding: 0 32px; font: 600 40px/1 Consolas, monospace; color: var(--soft); }
 /* ── 실습 끝 CSS ── */
+#theme, #brand { display: none !important; }
 </style>
 </head>
 <body>
@@ -495,7 +496,7 @@ figure.sc-fig:has(> figcaption) > video { height: auto; flex: 1 1 0; min-height:
     <button data-theme="dark">☾ 다크</button>
   </div>
   <div id="brand"></div>
-  <p class="side-keys">← → 넘기기 · T 목차 · D 모드 · M 테마 · F 전체 화면</p>
+  <p class="side-keys">← → 넘기기 · T 목차 · F 전체 화면</p>
 </aside>
 <button class="icon-btn" id="open-side" title="목차 열기 (T)">☰</button>
 <div id="toast"></div>
@@ -861,8 +862,6 @@ addEventListener('keydown', e => {
   else if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key) || (e.key === 'Enter' && e.shiftKey)) { e.preventDefault(); prev(); }
   else if (e.code === 'KeyF') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
   else if (e.code === 'KeyT') toggleSide(document.body.classList.contains('no-side'));
-  else if (e.code === 'KeyD') setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
-  else if (e.code === 'KeyM') nextBrand(e.shiftKey ? -1 : 1);
 });
 // 창 크기·목차 열고 닫기 모두 #view 크기 변화로 받아 다시 맞춘다
 new ResizeObserver(fit).observe(view);
