@@ -476,6 +476,11 @@ html[data-theme="dark"] .git3 .box h3 img { filter: invert(1); }
 .thanks .who { font: 600 36px/1 var(--font); color: var(--muted); }
 .thanks .links { display: flex; gap: 24px; margin-top: 20px; }
 .thanks .links .golink img { width: 52px; height: 52px; padding: 0; background: none; }
+
+.study .t b { font-size: 46px; }
+.study .t .who { display: flex; flex-direction: column; gap: 10px; }
+.study .t .who .golink { font-size: 26px; }
+.study .t .who .golink img { width: 30px; height: 30px; }
 /* ── 실습 시작 CSS ── */
 /* 11. 실습 한 단계: 왼쪽 큰 캡처, 오른쪽 치는 말(복사 단추)·성공 화면 */
 .sc-step .sc-body { display: grid; grid-template-columns: minmax(0, 1fr) 600px; grid-template-rows: minmax(0, 100%); gap: 56px; align-items: center; }
@@ -602,7 +607,7 @@ html[data-theme="dark"] .git3 .box h3 img { filter: invert(1); }
   </section>
   <section class="slide sc sc-step" data-id="p08" data-title="앱에게 묻기" data-group="② 터미널 · 바로가기" data-exempt="글 많음,문장 샘,배치 반복">
     <div class="sc-head"><span class="sc-chip">② 터미널</span><h2 class="sc-title">앱에게 묻기</h2></div>
-    <div class="sc-body"><figure class="sc-fig"><img alt="" src="실습 캡처/P08a.jpg"></figure><div class="sc-side"><div class="say"><p class="say-k"><span>치는 말</span><button class="cp" data-cp="나는 이제 터미널에 클로드를 깔고 싶어. 알려줘">복사</button></p><p class="say-t ">나는 이제 터미널에 클로드를 깔고 싶어. 알려줘</p><span class="cp-msg"></span></div></div></div>
+    <div class="sc-body"><figure class="sc-fig"><img alt="" src="실습 캡처/P08a.jpg"></figure><div class="sc-side"><div class="say"><p class="say-k"><span>치는 말</span><button class="cp" data-cp="나는 이제 터미널에 클로드를 깔고 싶어. 알려줘">복사</button></p><p class="say-t ">나는 이제 터미널에 클로드를 깔고 싶어. 알려줘</p><span class="cp-msg"></span></div><p class="say-note" style="font-size:30px"><b style="color:var(--ink)">터미널이 끝내 안 되면?</b> 데스크톱 앱 Code 탭으로 계속해도 괜찮아요. ③부터 똑같이 돼요.</p></div></div>
   </section>
   <section class="slide sc sc-step" data-id="p09" data-title="터미널 열기" data-exempt="글 많음,문장 샘,배치 반복">
     <div class="sc-head"><span class="sc-chip">② 터미널</span><h2 class="sc-title">터미널 열기</h2></div>
@@ -610,7 +615,7 @@ html[data-theme="dark"] .git3 .box h3 img { filter: invert(1); }
   </section>
   <section class="slide sc sc-step" data-id="p10" data-title="설치 명령" data-exempt="글 많음,문장 샘,배치 반복,그림 작음">
     <div class="sc-head"><span class="sc-chip">② 터미널</span><h2 class="sc-title">설치 명령</h2></div>
-    <div class="sc-body"><figure class="sc-fig"><img alt="" src="실습 캡처/P10n.jpg"></figure><div class="sc-side"><div class="say"><p class="say-k"><span>통째로 복사해서 붙여 넣기</span><button class="cp" data-cp="$v=(irm https://downloads.claude.ai/claude-code-releases/latest).Trim(); if($v -notmatch &#x27;^\d+\.\d+\.\d+&#x27;){throw &quot;버전을 못 받았어요. 인터넷·학교망을 확인하세요&quot;}; $d=&quot;$env:USERPROFILE\.claude\downloads&quot;; New-Item -ItemType Directory -Force $d | Out-Null; $f=&quot;$d\claude-$v.exe&quot;; curl.exe -fL --progress-bar -o $f &quot;https://downloads.claude.ai/claude-code-releases/$v/win32-x64/claude.exe&quot;; &amp; $f install; Start-Sleep 1; Remove-Item $f -Force -ErrorAction SilentlyContinue; $b=&quot;$env:USERPROFILE\.local\bin&quot;; $p=[Environment]::GetEnvironmentVariable(&#x27;Path&#x27;,&#x27;User&#x27;); if($p -notlike &quot;*$b*&quot;){[Environment]::SetEnvironmentVariable(&#x27;Path&#x27;,&quot;$p;$b&quot;,&#x27;User&#x27;)}; $env:Path+=&quot;;$b&quot;; claude --version">복사</button></p><p class="say-t cmd"><span class="nw">$v=(irm</span> <span class="nw">…/latest)</span> <span class="nw">…</span> <span class="nw">curl.exe</span> <span class="nw">…</span> <span class="nw">claude</span> <span class="nw">--version</span></p><span class="cp-msg"></span></div><p class="say-note">붙여 넣기: 검은 창에서 마우스 오른쪽 클릭 또는 Ctrl+V.</p><p class="say-note"><b style="color:var(--ink)">#### 막대가 100%까지 차면 정상</b> — 300MB라 1~3분. 길 등록·버전 확인까지 이 한 줄이 다 해요. 기다리는 동안 데스크톱 앱에 시켜 보기 — 예: PPT 만들어 줘.</p></div></div>
+    <div class="sc-body"><figure class="sc-fig"><img alt="" src="실습 캡처/P10n.jpg"></figure><div class="sc-side"><div class="say"><p class="say-k"><span>통째로 복사해서 붙여 넣기</span><button class="cp" data-cp="$v=(irm https://downloads.claude.ai/claude-code-releases/latest).Trim(); if($v -notmatch &#x27;^\d+\.\d+\.\d+&#x27;){throw &quot;버전을 못 받았어요. 인터넷·학교망을 확인하세요&quot;}; $d=&quot;$env:USERPROFILE\.claude\downloads&quot;; New-Item -ItemType Directory -Force $d | Out-Null; $f=&quot;$d\claude-$v.exe&quot;; curl.exe -fL --progress-bar -o $f &quot;https://downloads.claude.ai/claude-code-releases/$v/win32-x64/claude.exe&quot;; &amp; $f install; Start-Sleep 1; Remove-Item $f -Force -ErrorAction SilentlyContinue; $b=&quot;$env:USERPROFILE\.local\bin&quot;; $p=[Environment]::GetEnvironmentVariable(&#x27;Path&#x27;,&#x27;User&#x27;); if($p -notlike &quot;*$b*&quot;){[Environment]::SetEnvironmentVariable(&#x27;Path&#x27;,&quot;$p;$b&quot;,&#x27;User&#x27;)}; $env:Path+=&quot;;$b&quot;; claude --version">복사</button></p><p class="say-t cmd"><span class="nw">$v=(irm</span> <span class="nw">…/latest)</span> <span class="nw">…</span> <span class="nw">curl.exe</span> <span class="nw">…</span> <span class="nw">claude</span> <span class="nw">--version</span></p><span class="cp-msg"></span></div><p class="say-note">붙여 넣기: 검은 창에서 마우스 오른쪽 클릭 또는 Ctrl+V. <b style="color:var(--ink)">끝내 안 되면 데스크톱 앱으로 계속해도 OK.</b></p><p class="say-note"><b style="color:var(--ink)">#### 막대가 100%까지 차면 정상</b> — 300MB라 1~3분. 길 등록·버전 확인까지 이 한 줄이 다 해요. 기다리는 동안 데스크톱 앱에 시켜 보기 — 예: PPT 만들어 줘.</p></div></div>
   </section>
   <section class="slide sc sc-step" data-id="p11" data-title="설치 끝" data-exempt="글 많음,문장 샘,배치 반복">
     <div class="sc-head"><span class="sc-chip">② 터미널</span><h2 class="sc-title">설치 끝</h2></div>
@@ -804,6 +809,14 @@ html[data-theme="dark"] .git3 .box h3 img { filter: invert(1); }
 <section class="slide sc sc-care" data-id="x07" data-title="조심할 것" data-exempt="글 많음,문장 샘,그림 없음">
   <div class="sc-head"><span class="sc-chip">조심</span><h2 class="sc-title">에이전트 쓸 때 · 공개 전에</h2></div>
   <div class="sc-body"><ol class="big-list five"><li><span>개인정보 파일은 열게 하지 않기<small>학생 명단·생기부·주민번호 든 파일은 작업 폴더에 두지 않기</small></span></li><li><span>학생 이름·사진·성적은 넣지 않기<small>공개 저장소는 누구나 볼 수 있어요</small></span></li><li><span>비밀키(API 키)는 올리지 않기<small>"비밀키가 깃에 안 올라가게 해 줘"</small></span></li><li><span>설치·삭제 명령은 읽고 허용하기</span></li><li><span>잘 될 때마다 커밋해 두기<small>망가지면 "아까로 되돌려 줘"</small></span></li></ol></div>
+</section>
+<section class="slide sc sc-tiles" data-id="x98" data-title="공부법" data-exempt="글 많음,문장 샘,그림 없음">
+  <div class="sc-head"><span class="sc-chip">더 해 보기</span><h2 class="sc-title">공부법</h2></div>
+  <div class="sc-body"><ul class="tiles4 study" style="grid-template-columns:repeat(3,1fr);max-width:1600px">
+    <li class="t"><div class="lgs"><img class="lg" alt="" src="더 해 보기/로고/threads.svg"></div><b>스레드</b><span>매일 쓰는 사람들의 글 따라가기</span><div class="who"><a class="golink" href="https://www.threads.com/@gptaku_ai" target="_blank" rel="noopener"><img alt="" src="더 해 보기/로고/threads.svg">지피타쿠 ↗</a><a class="golink" href="https://www.threads.com/@taehyeong_lim" target="_blank" rel="noopener"><img alt="" src="더 해 보기/로고/threads.svg">임태형 교수 ↗</a><a class="golink" href="https://www.threads.com/@specal1849" target="_blank" rel="noopener"><img alt="" src="더 해 보기/로고/threads.svg">공냥이 ↗</a></div></li>
+    <li class="t"><div class="lgs"><img class="lg" alt="" src="6 대웹앱 짤/logo-claude-orange.svg"></div><b>방과후 작업실</b><span>SE4A 소모임 · 같이 만들고, 막힌 거 같이 풀기 · 노트북만 들고 오기</span></li>
+    <li class="t"><div class="lgs"><img class="lg" alt="" src="6 대웹앱 짤/logo-claude.svg"></div><b>많이 쓰기</b><span>작은 업무부터 매일 맡기기 · 안 되면 캡처해서 묻기 · 쓰다 보면 새 쓰임이 보여요</span></li>
+  </ul></div>
 </section>
 <section class="slide sc sc-full" data-id="x99" data-title="감사합니다" data-exempt="문장 샘,그림 없음">
   <div class="sc-body"><div class="thanks"><p class="end">끝</p><h2>감사합니다</h2><p class="who">효성남초 양상경</p><div class="links"><a class="golink big" href="https://skyang9838-hue.github.io/portfolio/" target="_blank" rel="noopener"><img alt="" src="6 대웹앱 짤/logo-claude-orange.svg">제가 만든 것들 · 포트폴리오 ↗</a><a class="golink big" href="https://is.gd/deepvibe_padlet" target="_blank" rel="noopener"><img class="lg" alt="" src="더 해 보기/로고/padlet.svg">패들렛 · is.gd/deepvibe_padlet ↗</a></div></div></div>
