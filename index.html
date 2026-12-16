@@ -889,7 +889,7 @@ groups.forEach(g => {
   const a = g.items[0] + 1, b = g.items[g.items.length - 1] + 1;
   li.innerHTML = `<button class="grp-head"><span class="n"></span><span></span><span class="cnt">${a}–${b}</span></button><ol class="grp-items"></ol>`;
   li.querySelector('span:nth-child(2)').textContent = g.name;
-  li.firstChild.onclick = () => li.classList.toggle('open');
+  li.firstChild.onclick = () => { if (g.items.includes(cur)) li.classList.toggle('open'); else go(g.items[0]); };
   g.items.forEach(i => li.lastChild.appendChild(tocItem(i)));
   g.li = li;
   toc.appendChild(li);
