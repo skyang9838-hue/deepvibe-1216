@@ -332,8 +332,11 @@ div.file .sub { color: var(--muted); }
 /* 아래 점 내비 */
 #nav { position: fixed; bottom: 28px; left: calc(50% + var(--side-w) / 2); transform: translateX(-50%); display: flex; gap: 14px; padding: 14px 20px; border-radius: 999px; background: var(--pill); backdrop-filter: blur(20px); z-index: 10; transition: left .3s ease; }
 body.no-side #nav { left: 50%; }
-#nav button { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 999px; background: var(--dot); cursor: pointer; transition: width .3s, background .3s; }
-#nav button.on { width: 36px; background: var(--dot-on); }
+#nav { align-items: center; gap: 18px; padding: 12px 22px; }
+#nav .bar { position: relative; width: 360px; height: 4px; border-radius: 999px; background: var(--dot); cursor: pointer; }
+#nav .bar::before { content: ''; position: absolute; inset: -12px 0; } /* 누르기 쉬운 두께 */
+#nav .fill { height: 100%; width: 0; border-radius: inherit; background: var(--dot-on); transition: width .3s; }
+#nav .num { min-width: 64px; text-align: right; font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--dot-on); }
 /* 열 때는 전환 애니메이션 없이 (목차 닫힌 채 열 때 무대가 작게 잡히던 문제) */
 html.preload *, html.preload *::before, html.preload *::after { transition: none !important; }
 
@@ -872,11 +875,10 @@ const brandBox = document.getElementById('brand');
 const toast = document.getElementById('toast');
 let cur = 0;
 
+nav.innerHTML = '<div class="bar" data-noclick><div class="fill"></div></div><span class="num"></span>';
+const navBar = nav.querySelector('.bar'), navFill = nav.querySelector('.fill'), navNum = nav.querySelector('.num');
+navBar.onclick = e => { const r = navBar.getBoundingClientRect(); go(Math.round((e.clientX - r.left) / r.width * (slides.length - 1))); };
 slides.forEach((s, i) => {
-  const dot = document.createElement('button');
-  dot.setAttribute('aria-label', s.dataset.title);
-  dot.onclick = () => go(i);
-  nav.appendChild(dot);
 
 });
 
@@ -919,7 +921,8 @@ function go(i, showAll = false) {
   cur = Math.max(0, Math.min(slides.length - 1, i));
   slides.forEach((s, k) => s.classList.toggle('on', k === cur));
   steps().forEach(el => el.classList.toggle('shown', showAll));
-  [...nav.children].forEach((b, k) => b.classList.toggle('on', k === cur));
+  navFill.style.width = (slides.length > 1 ? cur / (slides.length - 1) * 100 : 100) + '%';
+  navNum.textContent = (cur + 1) + ' / ' + slides.length;
   toc.querySelectorAll('button[data-i]').forEach(b => b.classList.toggle('on', +b.dataset.i === cur));
   groups.forEach(g => g.li && g.li.classList.toggle('open', g.items.includes(cur)));
   const onBtn = toc.querySelector('button.on');
